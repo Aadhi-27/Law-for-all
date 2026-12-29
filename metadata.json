@@ -1,0 +1,10 @@
+{
+  "name": "Law for all",
+  "description": "AI-powered legal explainer helping citizens understand Indian law in simple language across regional languages with constitutional grounding, voice narration, and encrypted secure vault.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

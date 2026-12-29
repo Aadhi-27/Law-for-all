@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Nyaya Saathi — Indian Law Simplified</title>
+    <meta name="description" content="AI-powered legal explainer helping citizens understand Indian law in simple language across regional languages with constitutional grounding, voice narration, and encrypted secure vault." />
+    <meta property="og:title" content="Nyaya Saathi — Indian Law Simplified" />
+    <meta property="og:description" content="AI-powered legal explainer helping citizens understand Indian law in simple language across regional languages with constitutional grounding, voice narration, and encrypted secure vault." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Fraunces (Document serif) and Inter (Sans body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MSG91 SendOTP Configuration as requested -->
+    <script type="text/javascript">
+      var configuration = {
+        widgetId: "366972614935373337313933",
+        tokenAuth: "572409T2OYr9HQ36aac9672P1",
+        success: (data) => {
+          console.log('MSG91 success response', data);
+          window.dispatchEvent(new CustomEvent('msg91-otp-success', { detail: data }));
+        },
+        failure: (error) => {
+          console.log('MSG91 failure reason', error);
+          window.dispatchEvent(new CustomEvent('msg91-otp-failure', { detail: error }));
+        }
+      };
+    </script>
+    <script type="text/javascript">
+      (function loadOtpScript(urls) {
+        let i = 0;
+        function attempt() {
+          const s = document.createElement('script');
+          s.src = urls[i];
+          s.async = true;
+          s.onload = () => {
+            if (typeof window.initSendOTP === 'function') {
+              window.initSendOTP(configuration);
+            }
+          };
+          s.onerror = () => {
+            i++;
+            if (i < urls.length) {
+              attempt();
+            }
+          };
+          document.head.appendChild(s);
+        }
+        attempt();
+      })(['https://verify.msg91.com/otp-provider.js', 'https://verify.phone91.com/otp-provider.js']);
+    </script>
+  </head>
+  <body class="bg-[#F7F3E8] text-[#1D2A38] antialiased selection:bg-[#C89B3C]/20 selection:text-[#1D2A38]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

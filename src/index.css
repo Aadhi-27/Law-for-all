@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Fraunces', serif;
+    --font-sans: 'Inter', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-serif-doc {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Document Paper Texture & Warm Shadows */
+.paper-shadow {
+  box-shadow: 0 2px 10px -2px rgba(29, 42, 56, 0.06), 0 1px 3px -1px rgba(29, 42, 56, 0.04);
+}
+
+.paper-shadow-lg {
+  box-shadow: 0 10px 25px -4px rgba(29, 42, 56, 0.08), 0 4px 10px -3px rgba(29, 42, 56, 0.05);
+}
+
+.paper-border {
+  border-color: rgba(200, 155, 60, 0.25);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(29, 42, 56, 0.15);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+}
